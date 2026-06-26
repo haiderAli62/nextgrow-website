@@ -1,0 +1,21 @@
+# NextGrow Technologies
+
+> On-Demand DevOps & Cloud Infrastructure Retainers for Seed & Series A Startups.
+
+## Core Offerings
+- Fractional infrastructure leadership and cloud migrations.
+- Complete AWS architecture setup (EC2, EKS, Lambda, RDS, VPC, IAM).
+- Production Kubernetes orchestration, Helm, and GitOps (Argo CD).
+- Infrastructure as Code (Terraform, Terragrunt, AWS CDK).
+- CI/CD pipeline automation (GitHub Actions, GitLab CI).
+- Cloud observability and monitoring frameworks (Prometheus, Grafana, Datadog).
+
+## Pricing Structure
+- **Starter Plan ($1,500/month):** Up to 30 hours/month. Includes AWS maintenance, CI/CD pipeline patches, and Docker/K8s updates.
+- **Growth Plan ($3,000/month):** Up to 50 hours/month. Full Infrastructure as Code management, production cluster setup, and weekly syncs.
+
+## Contact & Booking
+- Website: https://nextgrowtechnologies.com
+- Main Contact: haiderch363@gmail.com
+- Scheduling: https://calendly.com/haiderch363/30min
+- LinkedIn: https://linkedin.com/in/haider-ali-iub
